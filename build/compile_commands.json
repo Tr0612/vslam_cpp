@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/thanush/vslam_cpp/build",
+  "command": "/usr/bin/g++  -I/home/thanush/vslam_cpp -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -std=gnu++17 -o CMakeFiles/run_kitti.dir/apps/run_kitti.cpp.o -c /home/thanush/vslam_cpp/apps/run_kitti.cpp",
+  "file": "/home/thanush/vslam_cpp/apps/run_kitti.cpp"
+},
+{
+  "directory": "/home/thanush/vslam_cpp/build",
+  "command": "/usr/bin/g++  -I/home/thanush/vslam_cpp -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -g -std=gnu++17 -o CMakeFiles/run_kitti.dir/core/io/kitti_loader.cpp.o -c /home/thanush/vslam_cpp/core/io/kitti_loader.cpp",
+  "file": "/home/thanush/vslam_cpp/core/io/kitti_loader.cpp"
+}
+]
